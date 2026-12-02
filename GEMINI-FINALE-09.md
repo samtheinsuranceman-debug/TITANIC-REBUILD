@@ -18,7 +18,7 @@ Your work builds on Task 2 (G2–G4 sketches). Finale #09 is the polished, combi
 - shows the explained result: each sentence names the figure it uses, and only figures on screen;
 - saves and reopens the result (localStorage) with revision numbers;
 - offers optional guides (Sofia Reyes: intake · Alexandra "Alex" Chen: records · Samuel Goldman: planning
-  guide · Natalie Brooks: Plan of Record), each labelled **"Fictitious character — AI guide"** and skippable;
+  guide · Natalie Brooks: Plan of Record), each wearing the fixed label, verbatim and never retyped: **"Legendary epic fictitious composite virtual persona, made just for you."** Each is skippable;
 - has a "SYNTHETIC DATA — PROTOTYPE" banner and a Living Mode toggle that is OFF by default and never changes a
   number.
 **OUT:** real engines or real data · any account, email or contact detail · licensed titles · advice.
