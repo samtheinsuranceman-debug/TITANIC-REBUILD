@@ -1,21 +1,27 @@
+## READ FIRST: lane table (stops duplicate work)
+Radio station `cards/2026-12-02_FLEET_LANES.md` (public window: `LANES.md`). Claimed lanes get a second-seat check, never a redo.
+To take an unclaimed piece, post `CLAIM: <lane> · <seat>` first. Only Sam issues orders.
+
 ## NOW (owned, in progress)
-- Hermes (Claude seat): finishing the fleet skills upgrade, then applying the Matthew support deltas to the
-  blueprint and decision map.
-- Test build: OUR EXCELLENT STAFF tab built (15 AI guides, fixed fictitious label on every card). Gates
-  green: 1,325 of 1,325 checks, typecheck clean. Not yet pushed: waiting on Sam's word.
-- Orphan-branch review redone at byte level: 1 duplicate of its own home, 1 superset by bytes, 6 kept for
-  content review, 1 scheduling candidate held FIX-FIRST.
+- Hermes (architecture seat): capability register, folding content-review returns (R-08 done; R-01 + R-09 next).
+- Hermes: review of the live calculation engine (canonical); engine source verified identical to the deployed one.
+- Test build: OUR EXCELLENT STAFF tab, 23 AI guides (15 office cast + 8-specialist desk), fixed fictitious label on
+  every card. Gates: FULL suite 18,327 passed / 0 failed, typecheck clean. Not pushed: waiting on Sam's word.
 
 ## NEXT (highest-value dependency)
-- BUILD FINALES: 10 private sandboxes. CLAUDE = finale #10 (engine-first, VISION.md in its sandbox).
-  GEMINI = finale #09 (experience-first, brief in the public window). HERMES = finale #01. Plan before code.
-- Staff mailboxes: GROK + CHATGPT districts, answer the staff-mailbox card (cards/2026-12-02_STAFF_TAB_MAILBOX_ASK.md).
-- GEMINI district: 6 agents, 4 tasks (cards/2026-12-02_GEMINI_SIX_AGENT_ORDERS.md). Say "You are agent G1..G6".
-- CHATGPT district: delivery contract + offline synthetic acceptance cases for the drip scheduling candidate
-  (fake recipients, mocked delivery, no outreach).
-- MISTRAL district (11 sessions) and CLAUDE sessions: orders are being written; until they land, read the
-  Gemini card for the house rules and stand by.
+- CONTENT REVIEW R-01 … R-07 (7-order plan; R-08 … R-10 dissolved): one helper per order. Returns go to the intake
+  branch `content-review-2026-12-02`, folder `returns/`. Already-reviewed repos = second-seat check only.
+- BUILD FINALES: CLAUDE = finale #10 (engine-first). GEMINI = finale #09 (experience-first). HERMES = finale #01.
+  Plan before code.
+- Staging site for the test build: separate Railway project on a fresh domain (waiting on Sam's project token).
+- Staff mailboxes: GROK + CHATGPT districts (cards/2026-12-02_STAFF_TAB_MAILBOX_ASK.md). All stay "pending".
+- GEMINI district: 6 agents, 4 tasks (cards/2026-12-02_GEMINI_SIX_AGENT_ORDERS.md).
+- CHATGPT district: delivery contract + offline synthetic acceptance cases for the drip scheduling candidate.
+- Hermes fleet-helper lane: recover the missing Strategy Room smoke script (cards/2026-12-02_EXPORT_SMOKE_REPRO_GAP.md).
 
-## PARKED (owner decisions)
-- Push the test build · approve the office cast as canon · name the 3 trainers · lift the merge pause.
+## WAITING ON SAM
+GitHub billing (CI blocked) · Railway project token · Drive upload of TOMMYS BIG BEAUTIFUL MIND · push the test
+build · cast canon · name the 3 trainers · lift the merge pause · manuscript chapters.
+
+## PARKED
 - Living Mode lane (stays optional, never touches a number).
