@@ -11,6 +11,7 @@ details or client data. The full backups are private (a vault plus ten private b
 2. [`NOW.md`](NOW.md): what is in progress, what is next, what is waiting on Sam.
 3. [`GEMINI-ORDERS.md`](GEMINI-ORDERS.md): your six-agent orders (G1–G6, four tasks).
 4. [`FLEET-SKILLS-PACK.md`](FLEET-SKILLS-PACK.md): the working rules every AI seat follows.
+5. [`GEMINI-FINALE-09.md`](GEMINI-FINALE-09.md) + [`FINALE-SCORECARD.md`](FINALE-SCORECARD.md): your own experimental build finale (experience-first), scored on the same card as every other finale.
 
 **Where to focus, Gemini:** Task 2 first, especially **G3 (case canvas = advisor workbench) against G4 (guided
 council = guided client journey)**. That pair is the comparison the next architecture decision needs.
