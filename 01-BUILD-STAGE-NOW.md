@@ -14,7 +14,7 @@ Every row sits at the LOWEST state it has proof for.
 | Estate census (branches) | **inspected** | 1,301 live heads = 502 new + 785 behind + 8 identical + 6 orphan; table closes | — (a record, not a build) | Hermes |
 | Old-branch ("orphan") review, 10 refs | **inspected** | byte-level: 1 duplicate of its own home, 1 superset by bytes, 6 kept for review, 1 candidate (2 refs) FIX-FIRST | content review of the kept files | Hermes |
 | Inventory corrections (165 rows, 8 stages, inactivity list) | **inspected** | recounted from the pinned snapshot; applied to the maps | — | Hermes |
-| OUR EXCELLENT STAFF tab (15 fictional AI guides) | **locally tested** | 1,325/1,325 checks, typecheck clean, rendered 15/15 cards | a different seat re-runs it (staging) → Sam's word to push | Hermes / reviewer |
+| OUR EXCELLENT STAFF tab (15 fictional AI guides) | **locally tested** | FULL suite: 18,326 passed, 0 failed; typecheck clean; 15/15 cards; saved profile links open. (An earlier partial run hid 4 gate failures; found and fixed.) | a different seat re-runs it (staging) → Sam's word to push | Hermes / reviewer |
 | Staff mailboxes | **unknown** | only the shared support inbox exists on record | fleet answers the mailbox card | Grok + ChatGPT districts |
 | Drip-email scheduling candidate | **inspected** (FIX-FIRST) | static review: marks steps sent before delivery; no atomic claim | delivery contract + offline synthetic tests | ChatGPT district |
 | Calculation engine 1.8.0 (12 functions) | **deployed** (version level) | live /health reports 1.8.0 + the 12 functions; the deploy repo declares the same | Railway's exact commit binding confirmed | Claude |
