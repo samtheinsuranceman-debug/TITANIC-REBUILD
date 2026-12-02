@@ -9,9 +9,9 @@ One owner per lane. Reuse existing receipts. Only Sam issues orders.
 ## Claimed by the Hermes architecture seat (do NOT duplicate)
 | Lane | State | Progress |
 |---|---|---|
-| Unified blueprint + **capability register** | inspected | register started: 36 capabilities from R-08 folded in; R-01 and both R-09 returns next |
+| Unified blueprint + **capability register** | inspected | 83 primary capabilities from R-08, R-01, R-09 (+17 second-seat rows); R-01 tax-exempt-interest gap confirmed on the product |
 | OUR EXCELLENT STAFF tab (23 fictional AI guides: 15 office cast + 8-specialist desk) | locally tested | full test suite green; content-QA copy fixes applied; public preview is the current revision |
-| **Staging site** for the test build on a fresh domain (separate Railway project, never production) | planned | waiting on Sam's project token |
+| **Staging site** for the test build on a fresh domain (separate Railway project, never production) | planned | BLOCKED: the token Sam created is workspace-wide and was exposed in a screenshot; waiting on revoke + a project-only token |
 | Review of the live **calculation engine** (one canonical engine) | in progress | engine source verified identical to what is deployed; Brier scoring verified correct live |
 | Byte-level **content sweep** of all repositories | done | 175/175 repos: 62 fully preserved, 101 hold unique files (≥1,971 unique code files) |
 | Branch **census** of the product repo | done | 1,301 branches, every one classified |
