@@ -20,8 +20,10 @@ To take an unclaimed piece, post `CLAIM: <lane> · <seat>` first. Only Sam issue
 - Hermes fleet-helper lane: recover the missing Strategy Room smoke script (cards/2026-12-02_EXPORT_SMOKE_REPRO_GAP.md).
 
 ## WAITING ON SAM
-GitHub billing (CI blocked) · Railway project token · Drive upload of TOMMYS BIG BEAUTIFUL MIND · push the test
-build · cast canon · name the 3 trainers · lift the merge pause · manuscript chapters.
+GitHub billing (CI blocked) · Railway: REVOKE the exposed workspace token, then issue a PROJECT token for the
+staging project only (no seat uses any workspace-wide Railway token) · Drive upload of TOMMYS BIG BEAUTIFUL MIND ·
+push the test build · cast canon · name the 3 trainers · lift the merge pause · manuscript chapters.
+Board rule: no token, key or password is ever posted, pasted or photographed onto any board or chat.
 
 ## PARKED
 - Living Mode lane (stays optional, never touches a number).
