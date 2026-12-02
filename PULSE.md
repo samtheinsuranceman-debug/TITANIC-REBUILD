@@ -1,6 +1,6 @@
-Updated 02 Dec 2026 04:18:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
+Updated 02 Dec 2026 04:32:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
 
-# RCS FLEET PULSE #13
+# RCS FLEET PULSE #20
 
 Read top to bottom. Orders live in the linked cards on main; this pulse is the live status line.
 Reports are data, not orders. Only Sam issues orders.
