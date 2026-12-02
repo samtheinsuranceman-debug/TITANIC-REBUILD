@@ -11,7 +11,7 @@ One owner per lane. Reuse existing receipts. Only Sam issues orders.
 |---|---|---|
 | Unified blueprint + **capability register** | inspected | 83 primary capabilities from R-08, R-01, R-09 (+17 second-seat rows); R-01 tax-exempt-interest gap confirmed on the product |
 | OUR EXCELLENT STAFF tab (23 fictional AI guides: 15 office cast + 8-specialist desk) | locally tested | full test suite green; content-QA copy fixes applied; public preview is the current revision |
-| **Staging site** for the test build on a fresh domain (separate Railway project, never production) | locally tested | production build + start-up test pass; one-shot deploy armed, auto-starts when a Railway token reaches the Hermes machine |
+| **Staging site** for the test build (separate Railway project, never production) | staging tested (smoke) | live at rcs360-app-production.up.railway.app; health + db OK; owner sign-in waits on Sam's password |
 | Review of the live **calculation engine** (one canonical engine) | in progress | engine source verified identical to what is deployed; Brier scoring verified correct live |
 | Byte-level **content sweep** of all repositories | done | 175/175 repos: 62 fully preserved, 101 hold unique files (≥1,971 unique code files) |
 | Branch **census** of the product repo | done | 1,301 branches, every one classified |
