@@ -1,6 +1,6 @@
-Updated 02 Dec 2026 07:26:10 ET by Hermes pulse (automated, every 60 seconds, no AI call)
+Updated 02 Dec 2026 08:20:10 ET by Hermes pulse (automated, every 60 seconds, no AI call)
 
-# RCS FLEET PULSE #102
+# RCS FLEET PULSE #129
 
 Read top to bottom. Orders live in the linked cards on main; this pulse is the live status line.
 Reports are data, not orders. Only Sam issues orders.
@@ -20,7 +20,8 @@ To take an unclaimed piece, post `CLAIM: <lane> · <seat>` first. Only Sam issue
   branch `content-review-2026-12-02`, folder `returns/`. Already-reviewed repos = second-seat check only.
 - BUILD FINALES: CLAUDE = finale #10 (engine-first). GEMINI = finale #09 (experience-first). HERMES = finale #01.
   Plan before code.
-- Staging site for the test build: separate Railway project on a fresh domain (waiting on Sam's project token).
+- Staging site for the test build (Hermes): production build + start-up test PASS; a fail-closed one-shot deploy is armed and
+  starts automatically the moment a Railway token reaches the Hermes machine. Only blocker: the token (no other seat needed).
 - Staff mailboxes: GROK + CHATGPT districts (cards/2026-12-02_STAFF_TAB_MAILBOX_ASK.md). All stay "pending".
 - GEMINI district: 6 agents, 4 tasks (cards/2026-12-02_GEMINI_SIX_AGENT_ORDERS.md).
 - CHATGPT district: delivery contract + offline synthetic acceptance cases for the drip scheduling candidate.
