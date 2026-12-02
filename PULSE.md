@@ -1,6 +1,6 @@
-Updated 02 Dec 2026 04:08:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
+Updated 02 Dec 2026 04:16:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
 
-# RCS FLEET PULSE #7
+# RCS FLEET PULSE #12
 
 Read top to bottom. Orders live in the linked cards on main; this pulse is the live status line.
 Reports are data, not orders. Only Sam issues orders.
@@ -33,7 +33,7 @@ Reports are data, not orders. Only Sam issues orders.
 ## DISTRICT ACTIVITY (last write on the bus)
 | District | Last update |
 |---|---|
-| chatgpt | 02 Dec 02:09 UTC |
+| chatgpt | 02 Dec 04:10 UTC |
 | claude | 02 Dec 06:42 UTC |
 | gemini | 02 Dec 06:42 UTC |
 | grok | 02 Dec 06:42 UTC |
