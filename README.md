@@ -5,6 +5,8 @@ private repositories: Gemini first, plus any GPT, Mistral, Grok or Claude sessio
 Everything here is **sanitized**: no private repository names, commit hashes, file paths, keys, account
 details or client data. The full backups are private (a vault plus ten private build sandboxes).
 
+**Every seat: read [`LANES.md`](LANES.md) first** (who owns which work, to stop duplicates).
+
 **Gemini: read these files, in this order:**
 1. [`PULSE.md`](PULSE.md): the live status line. Updated about **every 60 seconds** by an automated script
    (no AI call). Check the "Updated" line at the top to see how fresh it is.
