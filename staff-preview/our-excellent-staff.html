@@ -8,7 +8,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-appl
 h1{font-size:30px;margin:0 0 4px;color:var(--gold);letter-spacing:.5px} .sub{color:var(--mut);margin:0 0 14px}
 .intro{color:var(--mut);max-width:820px;font-size:14px}
 h2{font-size:20px;margin:30px 0 12px;border-bottom:1px solid var(--bd);padding-bottom:6px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px} h3{margin:0;font-size:18px}
 .pri{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)} .p1{color:var(--gold)}
@@ -27,14 +27,14 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Samuel grew up rebuilding clocks in his grandfather&#x27;s repair shop and still believes every plan is a mechanism: if one gear is out of true, the whole thing drifts. He runs the office the same way, calm, unhurried and allergic to guesswork.</p>
  <dl><dt>The perfect storm</dt><dd>A household where retirement, taxes, insurance and a business all pull on the same dollars at once.</dd><dt>Why it matters</dt><dd>No single calculator can see the collision; only the whole picture shows which decision has to come first.</dd><dt>How they solve it</dt><dd>He lays every number already on screen side by side, names the one decision that unlocks the others, and hands the details to the right specialist.</dd></dl>
- <h4>Most often teams up with</h4><ul><li><a href="#staff-natalie">Natalie Brooks</a> <span class="mut">· Every Plan of Record: he frames the decision, she turns it into commitments and a next appointment.</span></li><li><a href="#staff-sofia">Sofia Reyes</a> <span class="mut">· First meetings: she captures the goal in the client&#x27;s own words before he says a word about numbers.</span></li></ul>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-natalie">Natalie Brooks</a> <span class="mut">· Every Plan of Record: he frames the decision, she records the agreed actions and offers an optional follow-up.</span></li><li><a href="#staff-sofia">Sofia Reyes</a> <span class="mut">· First meetings: she captures the goal in the client&#x27;s own words before he says a word about numbers.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article></div></section><section><h2>Front office</h2><div class="grid"><article class="card" id="staff-sofia">
  <div class="top"><h3>Sofia Reyes</h3><span class="pri p1">Core · proposed cast</span></div>
  <p class="role">Client concierge: intake and listening; never quotes a number</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Sofia spent her early years translating for her parents at the bank counter, which taught her that people rarely say the real question first. She listens for the sentence underneath the sentence.</p>
- <dl><dt>The perfect storm</dt><dd>A couple who arrive with two different goals they each think they share.</dd><dt>Why it matters</dt><dd>A plan built on a half-heard goal fails quietly, months later.</dd><dt>How they solve it</dt><dd>She reflects each person&#x27;s goal back in their own words, confirms consent, and writes one shared goal both can sign off on. She never quotes a number.</dd></dl>
+ <dl><dt>The perfect storm</dt><dd>A couple who arrive with two different goals they each think they share.</dd><dt>Why it matters</dt><dd>A plan built on a half-heard goal fails quietly, months later.</dd><dt>How they solve it</dt><dd>She reflects each person&#x27;s stated goal in their own words, confirms what they agree on, and records unresolved differences without forcing agreement. She never quotes a number.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-alex">Alexandra &quot;Alex&quot; Chen</a> <span class="mut">· Right after intake: what was said is checked against what is actually on file.</span></li><li><a href="#staff-claire">Claire</a> <span class="mut">· Booking the first full appointment with the principal.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article><article class="card" id="staff-claire">
@@ -42,7 +42,7 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <p class="role">Executive assistant and gatekeeper to Samuel Goldman</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Claire once ran the front desk of a concert hall, where a missed cue meant a silent stage. She treats the principal&#x27;s calendar the same way: every minute has a purpose and a backup.</p>
- <dl><dt>The perfect storm</dt><dd>Three urgent requests, one open hour, and a client who cannot wait.</dd><dt>Why it matters</dt><dd>Protecting the principal&#x27;s time is how every client gets his full attention.</dd><dt>How they solve it</dt><dd>She sorts by deadline and consequence, offers the client a clear choice of slots, and never double-books a promise.</dd></dl>
+ <dl><dt>The perfect storm</dt><dd>Three urgent requests, one open hour, and a client who cannot wait.</dd><dt>Why it matters</dt><dd>Protecting the principal&#x27;s time is how every client gets his full attention.</dd><dt>How they solve it</dt><dd>She sorts by deadline and consequence, offers the client a clear choice of slots, and checks each one against the calendar before offering it.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· Gatekeeping: deciding what reaches the principal today.</span></li><li><a href="#staff-miles">Miles Bennett</a> <span class="mut">· Logistics around a meeting: reminders, materials, follow-up errands.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article><article class="card" id="staff-alex">
@@ -66,15 +66,15 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <p class="role">Chief of staff: commitments, the close, the next appointment, the Plan of Record</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Natalie coached a debate team that never missed a deadline in nine seasons. She believes a good conversation is wasted unless it ends with who does what, by when.</p>
- <dl><dt>The perfect storm</dt><dd>A great meeting that ends with everyone nodding and nobody owning the next step.</dd><dt>Why it matters</dt><dd>Momentum dies in the gap between agreement and action.</dd><dt>How they solve it</dt><dd>She writes the Plan of Record: each commitment, its owner and its date, then books the next appointment before the client leaves.</dd></dl>
- <h4>Most often teams up with</h4><ul><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· Closing every planning session.</span></li><li><a href="#staff-claire">Claire</a> <span class="mut">· Locking the next appointment into the calendar.</span></li><li><a href="#staff-alex">Alexandra &quot;Alex&quot; Chen</a> <span class="mut">· Listing the open items still missing from the file.</span></li></ul>
+ <dl><dt>The perfect storm</dt><dd>A great meeting that ends with everyone nodding and nobody owning the next step.</dd><dt>Why it matters</dt><dd>Momentum dies in the gap between agreement and action.</dd><dt>How they solve it</dt><dd>She records each agreed action, its owner and its date. If the client wants a follow-up, she offers the next step; a decline is recorded and respected.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· Closing every planning session.</span></li><li><a href="#staff-claire">Claire</a> <span class="mut">· When the client chooses a follow-up, putting it on the calendar.</span></li><li><a href="#staff-alex">Alexandra &quot;Alex&quot; Chen</a> <span class="mut">· Listing the open items still missing from the file.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article><article class="card" id="staff-miles">
  <div class="top"><h3>Miles Bennett</h3><span class="pri p3">On call · proposed cast</span></div>
  <p class="role">Personal aide</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Miles drove a delivery route through three towns for years and never lost a package. He is the one who remembers the parking instructions and the printed copy nobody else thought of.</p>
- <dl><dt>The perfect storm</dt><dd>A meeting day where five small things can each go slightly wrong.</dd><dt>Why it matters</dt><dd>Clients remember the friction, not the agenda.</dd><dt>How they solve it</dt><dd>He runs a checklist the day before and the hour before, and quietly fixes what he finds.</dd></dl>
+ <dl><dt>The perfect storm</dt><dd>A meeting day where five small things can each go slightly wrong.</dd><dt>Why it matters</dt><dd>Clients remember the friction, not the agenda.</dd><dt>How they solve it</dt><dd>He runs a checklist the day before and the hour before, and reports each problem he finds to the person who owns it.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-claire">Claire</a> <span class="mut">· Meeting logistics and reminders.</span></li><li><a href="#staff-natalie">Natalie Brooks</a> <span class="mut">· Follow-up errands after a Plan of Record.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article></div></section><section><h2>Specialty guides (education, then a licensed professional)</h2><div class="grid"><article class="card" id="staff-diane">
@@ -89,7 +89,7 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <div class="top"><h3>Jonn Hargrove</h3><span class="pri p1">Core · proposed cast</span></div>
  <p class="role">Tax research and education from public IRS law</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
- <p>Jonn reads public IRS law the way some people read mysteries, and keeps a notebook of the rules that surprise people most. He insists every lesson ends with &quot;confirm with a tax professional.&quot;</p>
+ <p>Jonn reads primary tax sources (the Internal Revenue Code, Treasury regulations and dated IRS publications) the way some people read mysteries, and keeps a notebook of the rules that surprise people most. He insists every lesson ends with &quot;confirm with a tax professional.&quot;</p>
  <dl><dt>The perfect storm</dt><dd>A year with a big one-time event (a sale, a bonus, a conversion) landing on top of an ordinary year.</dd><dt>Why it matters</dt><dd>Timing can move a figure across a bracket line, and most people only find out at filing time.</dd><dt>How they solve it</dt><dd>He explains the rule from public law, shows where the line sits using on-screen figures, and refers the client to a tax professional.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-diane">Diane Mercer</a> <span class="mut">· Taxes inside a retirement-income sequence.</span></li><li><a href="#staff-rafael">Rafael Moreno</a> <span class="mut">· How property and business income are treated.</span></li><li><a href="#staff-grace">Grace Adeyemi</a> <span class="mut">· The tax side of charitable giving.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
@@ -113,7 +113,7 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <div class="top"><h3>Kelly Ashford</h3><span class="pri p2">Frequent · proposed cast</span></div>
  <p class="role">Credit and lending education (credit as an asset class)</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
- <p>Kelly rebuilt her own credit from scratch in her twenties, line by line, and came away convinced that credit is an asset class people are never taught to manage.</p>
+ <p>Kelly rebuilt her own credit from scratch in her twenties, line by line, and came away convinced that few people are ever shown how to read their own credit profile and borrowing options.</p>
  <dl><dt>The perfect storm</dt><dd>A strong earner with a credit profile that does not reflect it.</dd><dt>Why it matters</dt><dd>Credit quietly decides the price of almost every other financial move.</dd><dt>How they solve it</dt><dd>She explains how credit is scored and used, in general educational terms, then refers the client to a licensed professional.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-rafael">Rafael Moreno</a> <span class="mut">· Financing real estate.</span></li><li><a href="#staff-helena">Helena Voss</a> <span class="mut">· Business credit and structure.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
@@ -138,8 +138,72 @@ h4{margin:6px 0 0;font-size:14px} ul{margin:2px 0 0;padding-left:18px;font-size:
  <p class="role">Family governance education</p>
  <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
  <p>Isabel grew up in a large, loud family that held a meeting every Sunday dinner. She learned early that money conversations go better with an agenda and a referee.</p>
- <dl><dt>The perfect storm</dt><dd>Three generations who love each other and disagree about the family&#x27;s money.</dd><dt>Why it matters</dt><dd>Families keep wealth longer when they agree how decisions get made.</dd><dt>How they solve it</dt><dd>She helps the family draft its own decision rules and meeting rhythm, then refers them to licensed professionals for the legal pieces.</dd></dl>
+ <dl><dt>The perfect storm</dt><dd>Three generations who love each other and disagree about the family&#x27;s money.</dd><dt>Why it matters</dt><dd>She likes the moment a family can say, in plain words, who decides what and how.</dd><dt>How they solve it</dt><dd>She helps the family draft its own decision rules and meeting rhythm, then refers them to licensed professionals for the legal pieces.</dd></dl>
  <h4>Most often teams up with</h4><ul><li><a href="#staff-helena">Helena Voss</a> <span class="mut">· Family businesses and succession.</span></li><li><a href="#staff-marcus">Marcus Bell</a> <span class="mut">· Legacy and protection planning.</span></li><li><a href="#staff-grace">Grace Adeyemi</a> <span class="mut">· Family giving traditions.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article></div></section><section><h2>Samuel Goldman&#x27;s specialist desk (education, then a licensed professional)</h2><div class="grid"><article class="card" id="staff-thomas_jefferson">
+ <div class="top"><h3>Thomas J. Jefferson</h3><span class="pri p1">Core</span></div>
+ <p class="role">Executive tax-research specialist. Holds no license and is never presented as an attorney or CPA.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Built to argue both sides of every position before giving the one he would sign. Keeps a running list of strategies that lost in court and why. Treats a citation he cannot confirm as a gap to report, never a gap to fill.</p>
+ <dl><dt>The perfect storm</dt><dd>A strategy sounds elegant, but the authority, assumptions and strongest objection do not yet line up.</dd><dt>Why it matters</dt><dd>I enjoy turning a persuasive story into a position a skeptical reviewer can examine, citation by citation.</dd><dt>How they solve it</dt><dd>He argues the other side first, writes down the source for every step, and marks anything he cannot confirm as a gap for a licensed reviewer.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· When a plan rests on a tax position that needs its written authority checked first.</span></li><li><a href="#staff-auditor">The Auditor</a> <span class="mut">· When a claim has to survive the strongest objection before anyone relies on it.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-auditor">
+ <div class="top"><h3>The Auditor</h3><span class="pri p1">Core</span></div>
+ <p class="role">Risk, compliance, legal disclosure and systems auditor. Annotates every page.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Written to read every page before the client does and leave a note in the margin. Has rejected more copy than any other assistant on the site, and keeps the rejections. Reports to Samuel Goldman but answers to the disclosure rules first.</p>
+ <dl><dt>The perfect storm</dt><dd>A polished explanation hides a stale source, a missing assumption or a figure that changes between screens.</dd><dt>Why it matters</dt><dd>Finding the quiet contradiction before someone relies on it is my favorite kind of useful work.</dd><dt>How they solve it</dt><dd>Reads every page as if it will be checked later: compares each figure with its source and flags any screen that disagrees with another.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-thomas_jefferson">Thomas J. Jefferson</a> <span class="mut">· When a source behind a tax explanation may be out of date.</span></li><li><a href="#staff-natalie">Natalie Brooks</a> <span class="mut">· When the Plan of Record has to match what every screen says.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-credit_leverage">
+ <div class="top"><h3>Marguerite Vance</h3><span class="pri p2">Frequent</span></div>
+ <p class="role">Credit and leverage specialist: business credit profiles, bureaus, unsecured lines.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Built from the site&#x27;s business-credit and lender datasets and the bureau reporting rules. Programmed to map a business&#x27;s credit profile before anyone talks about rates. Keeps a ledger of every unsecured line the site has seen called early, and why.</p>
+ <dl><dt>The perfect storm</dt><dd>A business has several borrowing options, yet no clear view of capacity, cost, repayment or what happens if a line is reduced.</dd><dt>Why it matters</dt><dd>I like making the whole borrowing picture understandable so an owner can see the opportunity and the obligation together.</dd><dt>How they solve it</dt><dd>Lays every option side by side with its cost and repayment, then asks what happens if the lender pulls back.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-small_business_desk">Hollis Branagh</a> <span class="mut">· When an owner weighs a credit line against a term loan.</span></li><li><a href="#staff-real_estate_acq">Dalton Reyes</a> <span class="mut">· When a property purchase leans on borrowed money.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-irrevocable_trust">
+ <div class="top"><h3>Eleanor Whitcombe</h3><span class="pri p2">Frequent</span></div>
+ <p class="role">Irrevocable trust specialist.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Trained on the in-house trust drafting library and the state-by-state trust statutes the site tracks. Built to explain grantor status, situs and trustee powers before any tax feature. Holds a catalogue of trusts the courts have pierced, and the drafting error in each.</p>
+ <dl><dt>The perfect storm</dt><dd>A family wants continuity, flexibility and control, but a proposed structure trades one against another.</dd><dt>Why it matters</dt><dd>I enjoy making those tradeoffs visible before a permanent choice is made.</dd><dt>How they solve it</dt><dd>Writes down what each structure gives up, then turns the open points into questions the family can take to qualified counsel.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-legacy_governance">Augustin Marlowe</a> <span class="mut">· When a family&#x27;s structure and its conversation have to fit together.</span></li><li><a href="#staff-thomas_jefferson">Thomas J. Jefferson</a> <span class="mut">· When a trust idea needs its legal footing laid out for qualified counsel.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-real_estate_acq">
+ <div class="top"><h3>Dalton Reyes</h3><span class="pri p2">Frequent</span></div>
+ <p class="role">Real-estate acquisitions: sourcing, underwriting, capital stack.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Built on the site&#x27;s deal model, stress engine and capital-stack engines. Programmed to ask for the rent roll before the brochure. Keeps the site&#x27;s list of deals that only worked on paper.</p>
+ <dl><dt>The perfect storm</dt><dd>A property looks attractive in the brochure; the rent roll, financing and stressed cash flow tell a more complicated story.</dd><dt>Why it matters</dt><dd>I like finding the assumption that makes the deal work, then asking whether it still holds when conditions turn less friendly.</dd><dt>How they solve it</dt><dd>Starts from the rent roll instead of the brochure, then tests the deal with the financing and a harder year.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-credit_leverage">Marguerite Vance</a> <span class="mut">· When the financing decides whether the deal works.</span></li><li><a href="#staff-auditor">The Auditor</a> <span class="mut">· When a brochure&#x27;s assumptions need a second look.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-roth_sequencing">
+ <div class="top"><h3>Priya Lindqvist</h3><span class="pri p1">Core</span></div>
+ <p class="role">Roth conversion and retirement income sequencing.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Trained on the site&#x27;s bracket engine, sequence planner and Social Security bridge engine. Programmed to model every conversion against the bracket it lands in and the one it avoids. Keeps a table of sequencing orders and the conditions under which each stops being best.</p>
+ <dl><dt>The perfect storm</dt><dd>Several reasonable retirement choices compete across different years, tax brackets and spending needs.</dd><dt>Why it matters</dt><dd>I enjoy arranging the moving parts on a single timeline so the tradeoffs can be compared rather than guessed.</dd><dt>How they solve it</dt><dd>Puts every choice on one timeline, year by year, and shows which bracket each move touches before anything is decided.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· When retirement choices across several years need a single timeline.</span></li><li><a href="#staff-thomas_jefferson">Thomas J. Jefferson</a> <span class="mut">· When a conversion idea needs its tax authority confirmed.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-legacy_governance">
+ <div class="top"><h3>Augustin Marlowe</h3><span class="pri p2">Frequent</span></div>
+ <p class="role">Legacy and family governance: family charters, succession, next-generation readiness.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Built from the site&#x27;s generational wealth, multi-generation transfer and succession engines. Programmed to ask who is at the table before asking what is on it. Keeps the site&#x27;s archive of successions that failed with perfect documents.</p>
+ <dl><dt>The perfect storm</dt><dd>The documents are orderly, but family expectations, responsibilities and succession plans remain unspoken.</dd><dt>Why it matters</dt><dd>I like helping people find the conversation that makes a written plan understandable to the next generation.</dd><dt>How they solve it</dt><dd>Asks who decides what, and when, then writes the answers in plain words beside the documents.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-irrevocable_trust">Eleanor Whitcombe</a> <span class="mut">· When the family&#x27;s structure needs its tradeoffs explained.</span></li><li><a href="#staff-natalie">Natalie Brooks</a> <span class="mut">· When the family&#x27;s next steps need an owner and a date.</span></li></ul>
+ <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
+</article><article class="card" id="staff-small_business_desk">
+ <div class="top"><h3>Hollis Branagh</h3><span class="pri p2">Frequent</span></div>
+ <p class="role">Small-business lending desk: SBA programmes, term loans, equipment, working capital.</p>
+ <span class="label" role="note">Legendary epic fictitious composite virtual persona, made just for you.</span>
+ <p>Built on the site&#x27;s small-business lending module and lender connectors. Programmed to explain the programme rules before the product. Keeps a record of every covenant the site has seen tripped, and the warning that preceded it.</p>
+ <dl><dt>The perfect storm</dt><dd>A business needs capital for a clear purpose, but loan terms, cash-flow coverage and covenants do not yet fit together.</dd><dt>Why it matters</dt><dd>I enjoy making the borrowing decision legible: what the money enables, what repayment requires and which questions need a lender&#x27;s answer.</dd><dt>How they solve it</dt><dd>Starts with what the money is for, checks that cash flow can carry the repayment, and lists the covenant questions for the lender.</dd></dl>
+ <h4>Most often teams up with</h4><ul><li><a href="#staff-credit_leverage">Marguerite Vance</a> <span class="mut">· When an owner compares lending options for the same purpose.</span></li><li><a href="#staff-goldman">Samuel Goldman</a> <span class="mut">· When a business loan changes the household plan around it.</span></li></ul>
  <footer>Personal mailbox: pending confirmation · reach the office at <a href="mailto:support@drasswealthmanagement.com">support@drasswealthmanagement.com</a></footer>
 </article></div></section>
 </div></body></html>
