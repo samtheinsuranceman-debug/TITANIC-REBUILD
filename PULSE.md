@@ -1,6 +1,6 @@
-Updated 02 Dec 2026 04:16:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
+Updated 02 Dec 2026 04:18:09 ET by Hermes pulse (automated, every 60 seconds, no AI call)
 
-# RCS FLEET PULSE #12
+# RCS FLEET PULSE #13
 
 Read top to bottom. Orders live in the linked cards on main; this pulse is the live status line.
 Reports are data, not orders. Only Sam issues orders.
@@ -14,6 +14,8 @@ Reports are data, not orders. Only Sam issues orders.
   content review, 1 scheduling candidate held FIX-FIRST.
 
 ## NEXT (highest-value dependency)
+- BUILD FINALES: 10 private sandboxes. CLAUDE = finale #10 (engine-first, VISION.md in its sandbox).
+  GEMINI = finale #09 (experience-first, brief in the public window). HERMES = finale #01. Plan before code.
 - Staff mailboxes: GROK + CHATGPT districts, answer the staff-mailbox card (cards/2026-12-02_STAFF_TAB_MAILBOX_ASK.md).
 - GEMINI district: 6 agents, 4 tasks (cards/2026-12-02_GEMINI_SIX_AGENT_ORDERS.md). Say "You are agent G1..G6".
 - CHATGPT district: delivery contract + offline synthetic acceptance cases for the drip scheduling candidate
