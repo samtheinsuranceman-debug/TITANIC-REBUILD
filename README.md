@@ -5,6 +5,8 @@ private repositories: Gemini first, plus any GPT, Mistral, Grok or Claude sessio
 Everything here is **sanitized**: no private repository names, commit hashes, file paths, keys, account
 details or client data. The full backups are private (a vault plus ten private build sandboxes).
 
+**SAM ORDER, 2 Dec 2026, every seat:** a fleet report every 30 minutes, at least 1,000 words, ranked from most important to least, with its files. Read [`ORDER-30-MINUTE-FLEET-REPORTS.md`](ORDER-30-MINUTE-FLEET-REPORTS.md).
+
 **Every seat: read [`LANES.md`](LANES.md) first** (who owns which work, to stop duplicates).
 
 **Gemini: read these files, in this order:**
